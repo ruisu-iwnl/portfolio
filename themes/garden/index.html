@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Pelaez, Night Garden</title>
+  <meta name="description" content="Luis Pelaez is a full stack web developer. Selected projects, skills and ways to get in touch.">
+  <meta name="theme-color" content="#131209">
+  <meta name="robots" content="noindex">
+  <meta property="og:title" content="Luis Pelaez, Full Stack Web Developer">
+  <meta property="og:description" content="Selected projects, skills and ways to get in touch.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../resources/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <!-- Geist and Geist Mono, pinned (fontsource on jsDelivr) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/geist@5.2.8/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-mono@5.2.8/index.css">
+  <!-- Phosphor icons, pinned -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The living detail: a vine that grows up the page edge as you scroll -->
+  <div class="plant" aria-hidden="true">
+    <svg id="plant" focusable="false">
+      <circle id="plant-seed" r="3"></circle>
+      <path id="plant-stem" pathLength="1"></path>
+      <g id="plant-leaves"></g>
+      <circle id="plant-tip" r="3" cx="0" cy="0"></circle>
+    </svg>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#hero">luis pelaez.</a>
+      <ul class="nav__links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span class="nav__bar nav__bar--top"></span>
+        <span class="nav__bar nav__bar--bottom"></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="menu" id="menu" aria-label="Menu" inert>
+    <ul class="menu__links">
+      <li style="--i:0"><a href="#hero">Home</a></li>
+      <li style="--i:1"><a href="#projects">Projects</a></li>
+      <li style="--i:2"><a href="#expertise">Expertise</a></li>
+      <li style="--i:3"><a href="#about">About</a></li>
+      <li style="--i:4"><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="hero" data-leaf="1" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="mono caption-4 hero__kicker reveal">Portfolio of</p>
+        <h1 class="heading-1 hero__title reveal" id="hero-title">Luis Pelaez</h1>
+        <p class="title-1 hero__sub reveal">Full Stack Web Developer</p>
+        <ul class="socials reveal" aria-label="Social links">
+          <li><a class="icon-btn" href="https://github.com/ruisu-iwnl" target="_blank" rel="noopener" aria-label="GitHub, opens in a new tab"><i class="ph ph-github-logo" aria-hidden="true"></i></a></li>
+          <li><a class="icon-btn" href="https://www.linkedin.com/in/ruisuiwnl/" target="_blank" rel="noopener" aria-label="LinkedIn, opens in a new tab"><i class="ph ph-linkedin-logo" aria-hidden="true"></i></a></li>
+          <li><a class="icon-btn" href="https://wa.me/639764274590" target="_blank" rel="noopener" aria-label="WhatsApp, opens in a new tab"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i></a></li>
+          <li><button class="icon-btn js-copy-email" type="button" data-email="e.luis.pelaez@gmail.com" aria-label="Copy email address"><i class="ph ph-envelope-simple" aria-hidden="true"></i></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Tagline reveal -->
+    <section class="tagline" id="tagline" data-leaf="1" aria-label="What I do">
+      <div class="container">
+        <p class="tagline__text heading-3" id="tagline-text">I maintain old systems, build new ones, and automate the boring parts.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" data-leaf="1" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="mono caption-4 label">Projects</p>
+            <h2 class="heading-4 section__title" id="projects-title">Selected work</h2>
+          </div>
+          <div class="filters">
+            <div class="seg" role="group" aria-label="Filter projects by type">
+              <button type="button" class="seg__btn" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="seg__btn" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+              <button type="button" class="seg__btn" data-filter="automation" aria-pressed="false">Automation</button>
+              <button type="button" class="seg__btn" data-filter="games" aria-pressed="false">Games</button>
+            </div>
+            <p class="mono caption-5 filters__count" id="filter-count" role="status"></p>
+          </div>
+        </div>
+        <ol class="rows" id="rows"></ol>
+        <noscript><p class="body-6 muted">The project list needs JavaScript. Projects are listed on the main portfolio page.</p></noscript>
+      </div>
+    </section>
+
+    <!-- Expertise -->
+    <section class="section" id="expertise" data-leaf="1" aria-labelledby="expertise-title">
+      <div class="container">
+        <div class="section__head section__head--stack reveal">
+          <p class="mono caption-4 label">Expertise</p>
+          <h2 class="heading-4 section__title" id="expertise-title">What I work with</h2>
+        </div>
+
+        <div class="groups">
+          <section class="group reveal" aria-labelledby="g-front">
+            <h3 class="mono caption-3 group__title" id="g-front">Front end and apps</h3>
+            <ul class="skills">
+              <li><span class="title-3">React and Next.js</span><span class="mono caption-5 muted">Next.js, React, TypeScript</span></li>
+              <li><span class="title-3">Design to code</span><span class="mono caption-5 muted">Figma, Tailwind, Framer Motion</span></li>
+              <li><span class="title-3">WordPress and WooCommerce</span><span class="mono caption-5 muted">WordPress, WooCommerce, Elementor, PHP</span></li>
+              <li><span class="title-3">Headless CMS</span><span class="mono caption-5 muted">Payload CMS, MongoDB</span></li>
+              <li><span class="title-3">Offline first PWA</span><span class="mono caption-5 muted">PWA, IndexedDB, Dexie</span></li>
+              <li><span class="title-3">Mobile development</span><span class="mono caption-5 muted">Flutter, Dart</span></li>
+            </ul>
+          </section>
+
+          <section class="group reveal" aria-labelledby="g-back">
+            <h3 class="mono caption-3 group__title" id="g-back">Back end and data</h3>
+            <ul class="skills">
+              <li><span class="title-3">Cloudflare platform</span><span class="mono caption-5 muted">Pages, Workers, D1, R2</span></li>
+              <li><span class="title-3">Auth and access control</span><span class="mono caption-5 muted">OAuth, Better Auth, RLS</span></li>
+              <li><span class="title-3">Data and databases</span><span class="mono caption-5 muted">PostgreSQL, Supabase, D1, SQLite</span></li>
+              <li><span class="title-3">API and payments</span><span class="mono caption-5 muted">PayMongo, Stripe, Webhooks, REST</span></li>
+              <li><span class="title-3">Legacy systems</span><span class="mono caption-5 muted">PHP 4 and 8, MySQL, Refactoring</span></li>
+            </ul>
+          </section>
+
+          <section class="group reveal" aria-labelledby="g-ai">
+            <h3 class="mono caption-3 group__title" id="g-ai">AI and agents</h3>
+            <ul class="skills">
+              <li><span class="title-3">AI and LLM integration</span><span class="mono caption-5 muted">OpenAI, Gemini, RAG</span></li>
+              <li><span class="title-3">Claude Code and agents</span><span class="mono caption-5 muted">Claude Code, Subagents, MCP</span></li>
+              <li><span class="title-3">Local AI and speech</span><span class="mono caption-5 muted">faster-whisper, Ollama, WASAPI</span></li>
+              <li><span class="title-3">Second brain</span><span class="mono caption-5 muted">Obsidian, Graphify, Markdown</span></li>
+            </ul>
+          </section>
+
+          <section class="group reveal" aria-labelledby="g-ops">
+            <h3 class="mono caption-3 group__title" id="g-ops">Automation and delivery</h3>
+            <ul class="skills">
+              <li><span class="title-3">Automation and scripting</span><span class="mono caption-5 muted">Python, Apps Script, CRON, n8n</span></li>
+              <li><span class="title-3">Testing and performance</span><span class="mono caption-5 muted">Playwright, Vitest, k6, Lighthouse</span></li>
+              <li><span class="title-3">CI and CD, monitoring</span><span class="mono caption-5 muted">GitHub Actions, Docker, Vercel, Sentry</span></li>
+              <li><span class="title-3">Security and abuse protection</span><span class="mono caption-5 muted">gitleaks, Turnstile, Rate limits</span></li>
+            </ul>
+          </section>
+
+          <section class="group reveal" aria-labelledby="g-play">
+            <h3 class="mono caption-3 group__title" id="g-play">Games and hardware</h3>
+            <ul class="skills">
+              <li><span class="title-3">Game development</span><span class="mono caption-5 muted">Luau, Roblox, Rojo, RCON</span></li>
+              <li><span class="title-3">Hardware and IoT</span><span class="mono caption-5 muted">Python, Flask, RFID</span></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" data-leaf="1" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__copy reveal">
+          <p class="mono caption-4 label">About</p>
+          <h2 class="heading-4 section__title" id="about-title">I maintain, build, and automate.</h2>
+          <p class="body-3 about__lead">Some projects mean studying old code closely until I really understand it, before I touch anything. Others mean building something new, from scratch, on a real deadline. And sometimes it is about automating the repetitive parts, like Discord bots or AI powered FAQ bots that answer questions on their own.</p>
+        </div>
+
+        <ol class="pillars">
+          <li class="reveal">
+            <span class="mono caption-3 pillars__n">01</span>
+            <h3 class="title-3">Maintaining systems</h3>
+            <p class="body-6 muted">Digging into existing codebases until I understand them fully, then finding the right moments to add something new.</p>
+          </li>
+          <li class="reveal">
+            <span class="mono caption-3 pillars__n">02</span>
+            <h3 class="title-3">Building from scratch</h3>
+            <p class="body-6 muted">New sites and systems built from the ground up, delivered on a real deadline.</p>
+          </li>
+          <li class="reveal">
+            <span class="mono caption-3 pillars__n">03</span>
+            <h3 class="title-3">Automation and bots</h3>
+            <p class="body-6 muted">Discord bots and RAG powered FAQ bots that handle repetitive questions automatically.</p>
+          </li>
+        </ol>
+
+        <div class="photos">
+          <figure class="photo reveal">
+            <img src="../../resources/img/tree.jpeg" width="1562" height="2047" loading="lazy" decoding="async" alt="A dark tree canopy against a purple dusk sky, above a field of grass.">
+          </figure>
+          <figure class="photo reveal">
+            <img src="../../resources/img/streetlight.jpeg" width="1536" height="2048" loading="lazy" decoding="async" alt="A wet street corner at night with a green pedestrian signal and a warm orange street lamp.">
+          </figure>
+          <figure class="photo reveal">
+            <img src="../../resources/img/fog.jpeg" width="1536" height="2048" loading="lazy" decoding="async" alt="A foggy street at dusk, a white taxi passing beneath an orange lamp.">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" data-leaf="1" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="reveal">
+          <p class="mono caption-4 label">Contact</p>
+          <h2 class="heading-4 section__title" id="contact-title">Let's discuss your next big idea.</h2>
+          <p class="body-3 contact__lead">I am always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+        </div>
+        <div class="contact__actions reveal">
+          <p class="mono title-2 contact__mail" id="contact-mail">e.luis.pelaez@gmail.com</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn--primary js-copy-email" data-email="e.luis.pelaez@gmail.com" aria-describedby="contact-mail">
+              <i class="ph ph-copy" aria-hidden="true"></i><span class="js-copy-label">Copy email address</span>
+            </button>
+            <a class="btn btn--ghost" href="mailto:e.luis.pelaez@gmail.com"><i class="ph ph-envelope-simple" aria-hidden="true"></i>Write an email</a>
+            <a class="btn btn--ghost" href="https://wa.me/639764274590" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i>WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+          <p class="mono caption-5 muted">Typical response, under 24 hours</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <span class="title-4">luis pelaez.</span>
+      <small class="caption-2 muted">&copy; <span id="year">2026</span></small>
+      <a class="footer__top body-5" href="#hero">Back to top <i class="ph ph-arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+
+  <script src="../../resources/js/projects-data.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>

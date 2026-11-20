@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Portfolio themes</title>
+  <style>
+    :root { --bg:#f4f1ea; --ink:#1b1a17; --muted:#5d5a52; --line:#1b1a17; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:400 16px/24px system-ui, sans-serif; padding:48px 16px; }
+    main { max-width:1100px; margin:0 auto; }
+    h1 { font-size:36px; line-height:40px; margin:0 0 8px; font-weight:600; text-wrap:balance; }
+    p.lead { color:var(--muted); margin:0 0 40px; max-width:60ch; text-wrap:pretty; }
+    .grid { display:grid; gap:24px; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+    a.card { display:block; text-decoration:none; color:inherit; border:2px solid var(--line); border-radius:16px; padding:16px; background:#fff; transition:transform .5s cubic-bezier(.22,1,.36,1); }
+    a.card:hover { transform:translateY(-4px); }
+    a.card:focus-visible { outline:3px solid #c0341f; outline-offset:4px; }
+    img { width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; border-radius:8px; border:1px solid #d8d3c6; display:block; margin-bottom:16px; }
+    h2 { font-size:20px; line-height:28px; margin:0; font-weight:600; }
+    .tag { font:500 12px/16px ui-monospace, monospace; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+    p.d { margin:8px 0 0; color:var(--muted); font-size:14px; line-height:20px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Pick a portfolio theme</h1>
+  <p class="lead">Three redesign prototypes with your real projects, photos and copy. Open one, scroll the whole page, try it on a phone width too.</p>
+  <div class="grid">
+    <a class="card" href="paper/">
+      <img src="paper/shots/hero-1440.png" alt="Paper Desk hero">
+      <span class="tag">Theme A · light</span>
+      <h2>Paper Desk</h2>
+      <p class="d">Warm paper, ink and one tomato accent. Projects as a numbered ledger with a tilting preview that follows the cursor.</p>
+    </a>
+    <a class="card" href="sticker/">
+      <img src="sticker/shots/hero-1440.png" alt="Sticker Sheet hero">
+      <span class="tag">Theme B · light, colour</span>
+      <h2>Sticker Sheet</h2>
+      <p class="d">Cream page, thick outlines, flat colour tiles and buttons that press down like real ones.</p>
+    </a>
+    <a class="card" href="garden/">
+      <img src="garden/shots/hero-1440.png" alt="Night Garden hero">
+      <span class="tag">Theme C · dark</span>
+      <h2>Night Garden</h2>
+      <p class="d">Near black with one amber accent and a thin vine that grows up the page as you scroll.</p>
+    </a>
+  </div>
+</main>
+</body>
+</html>
